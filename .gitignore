@@ -1,0 +1,8 @@
+build/
+build-*/
+build_*/
+cmake-build-*/
+*.bin
+tmp/*
+tmp_tests/*
+!tmp/.gitkeep
