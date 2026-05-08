@@ -2,9 +2,9 @@
 #include <iostream>
 #include <string>
 
-#include "file_tape.h"
-#include "tape_config.h"
-#include "tape_sorter.h"
+#include "file_tape.hpp"
+#include "tape_config.hpp"
+#include "tape_sorter.hpp"
 
 int main(int argc, char* argv[]) {
     std::ios_base::sync_with_stdio(false);

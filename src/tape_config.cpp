@@ -1,4 +1,4 @@
-#include "tape_config.h"
+#include "tape_config.hpp"
 
 #include <cctype>
 #include <fstream>

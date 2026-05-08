@@ -5,8 +5,8 @@
 #include <filesystem>
 #include <vector>
 
-#include "i_tape.h"
-#include "tape_config.h"
+#include "i_tape.hpp"
+#include "tape_config.hpp"
 
 class tape_sorter {
 public:

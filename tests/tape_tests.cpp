@@ -10,9 +10,9 @@
 
 #include <gtest/gtest.h>
 
-#include "file_tape.h"
-#include "tape_config.h"
-#include "tape_sorter.h"
+#include "file_tape.hpp"
+#include "tape_config.hpp"
+#include "tape_sorter.hpp"
 
 void write_values(const std::filesystem::path& path,
                   const std::vector<std::int32_t>& values) {

@@ -1,4 +1,4 @@
-#include "tape_sorter.h"
+#include "tape_sorter.hpp"
 
 #include <algorithm>
 #include <cstdint>
@@ -6,7 +6,7 @@
 #include <stdexcept>
 #include <string>
 
-#include "file_tape.h"
+#include "file_tape.hpp"
 
 tape_sorter::tape_sorter(const tape_config& config) : config(config) {}
 

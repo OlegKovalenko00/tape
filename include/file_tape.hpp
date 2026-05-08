@@ -6,8 +6,8 @@
 #include <filesystem>
 #include <fstream>
 
-#include "i_tape.h"
-#include "tape_config.h"
+#include "i_tape.hpp"
+#include "tape_config.hpp"
 
 class file_tape : public i_tape {
 public:
